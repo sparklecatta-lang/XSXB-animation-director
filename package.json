@@ -1,0 +1,42 @@
+{
+  "name": "xsxb-animation-director",
+  "private": true,
+  "version": "0.1.0",
+  "description": "A code-only local WebApp for directing, trimming, retargeting, and exporting 3D animation clips.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sparklecatta-lang/XSXB-animation-director.git"
+  },
+  "bugs": {
+    "url": "https://github.com/sparklecatta-lang/XSXB-animation-director/issues"
+  },
+  "homepage": "https://github.com/sparklecatta-lang/XSXB-animation-director#readme",
+  "engines": {
+    "node": ">=22"
+  },
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "test": "node --test tests/*.test.mjs",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "assets:validate": "node scripts/validate-local-assets.mjs",
+    "release:check": "node scripts/check-release-boundary.mjs"
+  },
+  "dependencies": {
+    "fflate": "^0.8.3",
+    "mediabunny": "^1.50.9",
+    "react": "latest",
+    "react-dom": "latest",
+    "three": "^0.183.0"
+  },
+  "devDependencies": {
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "@types/three": "^0.183.0",
+    "@vitejs/plugin-react": "latest",
+    "typescript": "latest",
+    "vite": "latest"
+  }
+}

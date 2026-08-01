@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "packs": [
+    {
+      "id": "example-pack",
+      "url": "/local-assets/packs/example-pack/example-pack.glb",
+      "format": "glb",
+      "author": "Original author",
+      "pack": "Exact released pack name",
+      "actorMode": "original-rig",
+      "builtInProp": false,
+      "rotationXDegrees": 0,
+      "rotationYDegrees": 90,
+      "clips": [
+        {
+          "clipName": "Idle",
+          "displayName": "Idle",
+          "duration": 2,
+          "sourcePath": "original-file-name.fbx",
+          "boneMatch": "verified"
+        }
+      ]
+    }
+  ]
+}

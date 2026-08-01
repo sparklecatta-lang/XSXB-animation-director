@@ -1,0 +1,15 @@
+* text=auto
+
+.gitattributes text eol=lf
+.node-version text eol=lf
+
+*.ts text eol=lf
+*.tsx text eol=lf
+*.mjs text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+*.ps1 text eol=crlf
+
+*.ico binary
+*.png binary

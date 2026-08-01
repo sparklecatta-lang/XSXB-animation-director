@@ -1,0 +1,65 @@
+# Dependencies and generated output
+node_modules/
+dist/
+.runtime/
+*.log
+*.tsbuildinfo
+vite.config.js
+vite.config.d.ts
+__pycache__/
+*.py[cod]
+
+# Local asset workspace. Agents may write here, but it is never published.
+public/local-assets/**
+!public/local-assets/.gitkeep
+!public/local-assets/README.md
+!public/local-assets/animation-packs.example.json
+
+# Legacy/private asset locations kept for this workstation only.
+public/assets/animation-packs.json
+public/assets/animation-packs/
+public/assets/mesh2motion/
+public/assets/quaternius/
+public/assets/src-*.js
+asset-downloads/
+assets/
+blender-projects/
+reports/
+tools/
+unity-plugin/
+
+# Source media and generated exports must never enter the code repository.
+*.glb
+*.gltf
+*.fbx
+*.blend
+*.blend1
+*.obj
+*.mtl
+*.unitypackage
+*.zip
+*.7z
+*.rar
+*.exe
+*.dll
+*.mp4
+*.mov
+*.webm
+
+# Local QA captures. Curated public screenshots live only in docs/images/.
+director-*.png
+qa-*.png
+original-rig-preview.png
+webapp-*.png
+animation-director-qa.json
+/*.png
+/*.jpg
+/*.jpeg
+/*.bat
+/Soul骨骼手动校准说明.md
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
